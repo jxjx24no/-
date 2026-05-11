@@ -1,0 +1,12 @@
+# 4.635 ⇒ M=⟨U,C,N,E,Φ⟩
+
+[package]
+name = "vonneumann-physics"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "冯洛伊曼物理常数 - 无分支连续流形算子库"
+authors = ["JinXianHong"]
+
+[lib]
+crate-type = ["cdylib", "rlib"]
